@@ -18,7 +18,7 @@ const Dashboard = () => {
             <div className="dashboard-container">
 
                 <h1>
-                    Welcome To InterviewIQ AI
+                    Welcome To HireSense AI
                 </h1>
 
                 <p>

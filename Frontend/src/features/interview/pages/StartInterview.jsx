@@ -65,7 +65,7 @@ const StartInterview = () => {
     <div className="start-interview">
         <div className="interview-card">
 
-        <h1>InterviewIQ AI</h1>
+        <h1>HireSense AI</h1>
 
         <p>
             Upload your resume and start

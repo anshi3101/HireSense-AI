@@ -1,8 +1,8 @@
-# InterviewIQ AI – Role-Based AI Interview Screening Platform
+# HireSense-AI – Role-Based AI Interview Screening Platform
 
 ## Overview
 
-InterviewIQ AI is an AI-powered candidate screening platform that simulates structured technical interviews using Retrieval-Augmented Generation (RAG).
+HireSense-AI is an AI-powered candidate screening platform that simulates structured technical interviews using Retrieval-Augmented Generation (RAG).
 
 The system dynamically generates interview questions based on:
 
@@ -10,7 +10,7 @@ The system dynamically generates interview questions based on:
 * Selected Job Role
 * Role-Specific Knowledge Base
 
-Unlike traditional interview systems that rely on predefined questions, InterviewIQ AI retrieves relevant concepts from curated machine learning textbooks and generates context-aware technical interview questions tailored to the candidate's background.
+Unlike traditional interview systems that rely on predefined questions, HireSense-AI retrieves relevant concepts from curated machine learning textbooks and generates context-aware technical interview questions tailored to the candidate's background.
 
 ---
 
@@ -240,4 +240,4 @@ Anshi Srivastava
 
 B.Tech CSE (AI & ML)
 
-HireSense AI – AI-Powered Candidate Screening Platform
+HireSense-AI – AI-Powered Candidate Screening Platform
